@@ -32,8 +32,7 @@ MANIFEST
 *.manifest
 *.spec
 # Un-ignore our PyInstaller spec files (project deliverables, not generated)
-!shruggie-indexer-cli.spec
-!shruggie-indexer-gui.spec
+!pyinstaller-spec.spec
 
 # Installer logs
 pip-log.txt

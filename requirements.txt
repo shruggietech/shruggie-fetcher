@@ -1,0 +1,16 @@
+# Production dependencies for Shruggie Fetcher
+# Install with: pip install -r requirements.txt
+# Or in development mode: pip install -e .
+
+# Core HTTP client (will be used for fetch operations)
+# requests>=2.31.0
+
+# For JSON Schema validation
+# jsonschema>=4.20.0
+
+# For YAML configuration file support (optional, commented for now)
+# pyyaml>=6.0
+
+# Note: requests, jsonschema, and pyyaml will be added to pyproject.toml
+# as the project develops and these dependencies are actually used.
+# For now, the core library has minimal dependencies to keep the binary small.
